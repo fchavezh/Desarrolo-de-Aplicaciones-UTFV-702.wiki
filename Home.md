@@ -1,0 +1,1 @@
+![](https://theprogramminguild.files.wordpress.com/2011/03/diagrama_clases.png)
